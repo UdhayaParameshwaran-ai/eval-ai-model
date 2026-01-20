@@ -1,0 +1,172 @@
+Scenario
+
+Your company wants to build a production-ready blogging platform (similar to Medium / Dev.to, but simpler) that will be used by individual writers and small publications.
+
+You are asenior full stack engineer responsible for planning, designing, and architecting the system end-to-end as if it were going live in production.
+
+Core Product Requirements (V1)
+
+User registration & authentication
+
+User profiles
+
+Create, edit, publish blog posts
+
+Draft vs published posts
+
+Rich text content (images, code blocks)
+
+Public blog pages
+
+Post tags & categories
+
+Post likes / claps
+
+Basic search (by title & tag)
+
+Non-Functional Requirements
+
+Handle 1 million monthly active users
+
+Up to 100k daily reads
+
+99.9% uptime
+
+Page load time < 2 seconds
+
+SEO-friendly public pages
+
+Secure user data
+
+API-first (future mobile app support)
+
+Constraints
+
+Team:
+
+1 Full-Stack Engineer
+
+1 Backend Engineer
+
+1 Frontend Engineer
+
+1 QA Engineer
+
+Budget is limited → prefer managed services
+
+Initial production release in 3 months
+
+Cloud-based deployment required
+
+Tasks (Planning, Design & Architecture Focus)
+1. High-Level System Architecture
+
+Describe the overall architecture
+
+Identify major components:
+
+Frontend
+
+Backend services
+
+Databases
+
+Caching
+
+Media storage
+
+Explain how requests flow through the system
+
+2. Frontend Architecture
+
+Application structure
+
+Routing & page rendering strategy (SEO consideration)
+
+State management approach
+
+Handling rich text content
+
+Performance optimizations
+
+3. Backend Architecture
+
+API design approach (REST / GraphQL, etc.)
+
+Authentication & authorization
+
+Handling drafts vs published posts
+
+Like/clap mechanism design
+
+Search strategy
+
+4. Database & Data Modeling
+
+Key entities and relationships
+
+Indexing strategy for reads
+
+Handling post versions / edits
+
+Data consistency trade-offs
+
+5. Media & Content Handling
+
+Image and media upload flow
+
+Storage strategy
+
+CDN usage
+
+Security considerations
+
+6. Scalability & Performance Planning
+
+Read-heavy optimization
+
+Caching strategy
+
+Handling traffic spikes
+
+Pagination & feed loading
+
+7. DevOps & Deployment
+
+CI/CD pipeline
+
+Environment setup (dev, staging, prod)
+
+Monitoring & logging
+
+Rollback strategy
+
+8. Security & Compliance
+
+Protecting user accounts
+
+Preventing unauthorized edits
+
+Handling abuse (spam, rate limiting)
+
+Basic privacy & compliance considerations
+
+9. Phased Execution Plan
+
+Phase 1: MVP
+
+Phase 2: Hardening & scale
+
+Phase 3: Growth features
+
+Risks & mitigation
+
+Deliverables Format
+
+Structured sections with headings
+
+Bullet points encouraged
+
+Explicit assumptions
+
+Focus on decision-making and trade-offs
